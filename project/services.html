@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the virtual consultation services offered by CareLink Virtual Clinic, from general medicine to nutrition and mental wellness.">
+  <meta name="author" content="Daphcar Fortune">
+  <title>Services | CareLink Virtual Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&amp;family=Source+Serif+4:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/common.js" defer></script>
+  <script src="scripts/services-data.js" defer></script>
+  <script src="scripts/services.js" defer></script> 
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" width="48" height="48" alt="">
+      <span>CareLink Virtual Clinic</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" aria-current="page">Services</a></li>
+        <li><a href="booking.html">Book a Consultation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Our services</h1>
+    <p>Choose the type of virtual consultation you need. Each visit is held by video.</p>
+
+    <div class="filter">
+      <label for="category-filter">Filter by category</label>
+      <select id="category-filter" name="category-filter"></select>
+      <p id="result-count" role="status"></p>
+    </div>
+
+    <ul id="service-list" class="card-list service-list"></ul>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> CareLink Virtual Clinic.Daphcar Fortune👩‍⚕️.</p>
+    <p id="last-modified"></p>
+    <p><a href="references.html">References</a></p>
+  </footer>
+  <script src="scripts/common.js" defer></script>
+  <script type="module" src="scripts/services.js"></script>
+</body>
+</html>

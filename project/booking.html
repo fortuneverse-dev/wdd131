@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Book a virtual consultation with CareLink Virtual Clinic and manage your saved appointments.">
+  <meta name="author" content="Daphcar Fortune">
+  <title>Book a Consultation | CareLink Virtual Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&amp;family=Source+Serif+4:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/common.js" defer></script>
+  <script src="scripts/services-data.js" defer></script>
+  <script src="scripts/booking.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" width="48" height="48" alt="">
+      <span>CareLink Virtual Clinic</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="booking.html" aria-current="page">Book a Consultation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Book a consultation</h1>
+    <p>Fill in the form to book a virtual visit. Appointments are available Monday to Saturday. Your booked appointments are saved in this browser.</p>
+
+    <div class="booking-grid">
+      <form id="booking-form">
+        <fieldset>
+          <legend>Appointment details</legend>
+
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+
+          <label for="service">Service</label>
+          <select id="service" name="service" required></select>
+
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required>
+
+          <label for="time">Time</label>
+          <select id="time" name="time" required>
+            <option value="">Choose a time</option>
+            <option value="09:00">9:00 AM</option>
+            <option value="10:00">10:00 AM</option>
+            <option value="11:00">11:00 AM</option>
+            <option value="13:00">1:00 PM</option>
+            <option value="14:00">2:00 PM</option>
+            <option value="15:00">3:00 PM</option>
+            <option value="16:00">4:00 PM</option>
+          </select>
+
+          <label for="notes">Reason for the visit (optional)</label>
+          <textarea id="notes" name="notes" rows="4"></textarea>
+
+          <button class="button" type="submit">Book appointment</button>
+        </fieldset>
+        <p id="form-message" class="message" role="status"></p>
+      </form>
+
+      <section>
+        <h2>My appointments</h2>
+        <ul id="appointment-list" class="card-list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> CareLink Virtual Clinic.Daphcar Fortune👩‍⚕️.</p>
+    <p id="last-modified"></p>
+    <p><a href="references.html">References</a></p>
+  </footer>
+  <script src="scripts/common.js" defer></script>
+  <script type="module" src="scripts/booking.js"></script>
+</body>
+</html>
